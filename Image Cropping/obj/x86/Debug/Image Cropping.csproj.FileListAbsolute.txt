@@ -1,0 +1,85 @@
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Akash_Gupta\c#\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\Akash_Gupta\webservices\Demo\2010\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\Akash_Gupta\New Project\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Akash_Gupta\New Project\NewImgCrop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\Raghav\Image Cropping Project\NewImgCrop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+C:\Documents and Settings\ss410\Desktop\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\D drive data\shelly_projects_crunt\project_managemnt_gdp128_goe\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+D:\PBL Software Department\Image Cropping\Image Cropping\bin\Debug\Image Cropping.exe
+D:\PBL Software Department\Image Cropping\Image Cropping\bin\Debug\Image Cropping.pdb
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Form1.resources
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.Properties.Resources.resources
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip.resources
+D:\PBL Software Department\Image Cropping\Image Cropping\obj\x86\Debug\Image_Cropping.ZipUnzip1.resources
+\\192.168.0.93\tmp\Training\SOFTWARE-Code\SOFTWARE-Code-OLD\Dot_Net\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+\\192.168.0.93\tmp\Training\SOFTWARE-Code\SOFTWARE-Code-OLD\Dot_Net\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+\\192.168.0.93\tmp\Training\SOFTWARE-Code\SOFTWARE-Code-OLD\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+\\192.168.0.93\tmp\Training\SOFTWARE-Code\SOFTWARE-Code-OLD\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
+\\192.168.0.223\Software Share\projects\6. Miscellenious-pbl own tool\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.exe
+\\192.168.0.223\Software Share\projects\6. Miscellenious-pbl own tool\Image Cropping\Image Cropping\obj\x86\Debug\Image Cropping.pdb
